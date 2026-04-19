@@ -1,0 +1,22 @@
+app:
+  name: "warehouse-control"
+  env: "local"
+
+http:
+  address: ":8080"
+  timeout: 10s
+
+logger:
+  env: "local"
+  filename: ""
+  max_size: 100
+  max_backups: 5
+  max_age: 30
+
+db:
+  max_open_conns: 25
+  max_idle_conns: 25
+  conn_max_lifetime: 5m
+
+jwt:
+  ttl: 24h

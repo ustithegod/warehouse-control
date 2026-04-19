@@ -1,0 +1,11 @@
+DROP TRIGGER IF EXISTS items_audit_trigger ON items;
+DROP FUNCTION IF EXISTS audit_items_changes();
+DROP INDEX IF EXISTS item_history_action_idx;
+DROP INDEX IF EXISTS item_history_changed_at_idx;
+DROP INDEX IF EXISTS item_history_actor_id_idx;
+DROP INDEX IF EXISTS item_history_item_id_idx;
+DROP TABLE IF EXISTS item_history;
+DROP INDEX IF EXISTS items_created_at_idx;
+DROP INDEX IF EXISTS items_location_idx;
+DROP INDEX IF EXISTS items_name_idx;
+DROP TABLE IF EXISTS items;
